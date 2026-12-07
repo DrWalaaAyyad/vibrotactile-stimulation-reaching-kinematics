@@ -1,0 +1,25 @@
+{
+  "cutoffs_hz": [
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    11.0,
+    12.0,
+    13.0,
+    14.0,
+    15.0
+  ],
+  "regression_tail_min_hz": 10.0,
+  "reference_cutoff_hz": 10.0,
+  "rms_scope": "forward_only_10pct_reference_3D_hand_speed",
+  "raw": "unfiltered MOT coordinates interpolated to uniform time grid",
+  "filtered": "2nd order Butterworth filtfilt applied to MOT coordinates",
+  "station": "hand_r body origin (0,0,0) in ground",
+  "metric": "root-mean-square of Euclidean raw-minus-filtered XYZ position displacement"
+}

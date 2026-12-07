@@ -1,0 +1,91 @@
+Subject,Condition,Trial
+subject1,Baseline,3
+subject1,Baseline,19
+subject1,Biceps 100 ms,1
+subject1,Biceps 100 ms,6
+subject1,Biceps 330 ms,1
+subject1,Biceps 330 ms,10
+subject1,Triceps 100 ms,7
+subject1,Triceps 100 ms,15
+subject1,Triceps 330 ms,2
+subject1,Triceps 330 ms,10
+subject14,Baseline,3
+subject14,Baseline,13
+subject14,Biceps 100 ms,4
+subject14,Biceps 100 ms,7
+subject14,Biceps 330 ms,1
+subject14,Biceps 330 ms,9
+subject14,Triceps 100 ms,6
+subject14,Triceps 100 ms,9
+subject14,Triceps 330 ms,1
+subject14,Triceps 330 ms,7
+subject10,Baseline,5
+subject10,Baseline,17
+subject10,Biceps 100 ms,13
+subject10,Biceps 100 ms,16
+subject10,Biceps 330 ms,4
+subject10,Biceps 330 ms,8
+subject10,Triceps 100 ms,19
+subject10,Triceps 100 ms,20
+subject10,Triceps 330 ms,3
+subject10,Triceps 330 ms,17
+subject15,Baseline,9
+subject15,Baseline,13
+subject15,Biceps 100 ms,9
+subject15,Biceps 100 ms,13
+subject15,Biceps 330 ms,1
+subject15,Biceps 330 ms,19
+subject15,Triceps 100 ms,12
+subject15,Triceps 100 ms,20
+subject15,Triceps 330 ms,12
+subject15,Triceps 330 ms,17
+subject8,Baseline,3
+subject8,Baseline,15
+subject8,Biceps 100 ms,14
+subject8,Biceps 100 ms,17
+subject8,Biceps 330 ms,13
+subject8,Biceps 330 ms,15
+subject8,Triceps 100 ms,2
+subject8,Triceps 100 ms,9
+subject8,Triceps 330 ms,18
+subject8,Triceps 330 ms,20
+subject3,Baseline,1
+subject3,Baseline,20
+subject3,Biceps 100 ms,2
+subject3,Biceps 100 ms,14
+subject3,Biceps 330 ms,3
+subject3,Biceps 330 ms,5
+subject3,Triceps 100 ms,3
+subject3,Triceps 100 ms,20
+subject3,Triceps 330 ms,10
+subject3,Triceps 330 ms,18
+subject16,Baseline,5
+subject16,Baseline,17
+subject16,Biceps 100 ms,14
+subject16,Biceps 100 ms,15
+subject16,Biceps 330 ms,1
+subject16,Biceps 330 ms,10
+subject16,Triceps 100 ms,7
+subject16,Triceps 100 ms,19
+subject16,Triceps 330 ms,10
+subject16,Triceps 330 ms,16
+subject17,Baseline,5
+subject17,Baseline,11
+subject17,Biceps 100 ms,10
+subject17,Biceps 100 ms,19
+subject17,Biceps 330 ms,8
+subject17,Biceps 330 ms,10
+subject17,Triceps 100 ms,8
+subject17,Triceps 100 ms,11
+subject17,Triceps 330 ms,6
+subject17,Triceps 330 ms,10
+subject5,Baseline,5
+subject5,Baseline,12
+subject5,Biceps 100 ms,8
+subject5,Biceps 100 ms,11
+subject5,Biceps 330 ms,9
+subject5,Biceps 330 ms,10
+subject5,Triceps 100 ms,5
+subject5,Triceps 100 ms,10
+subject5,Triceps 330 ms,4
+subject5,Triceps 330 ms,5
