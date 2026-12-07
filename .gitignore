@@ -1,0 +1,31 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+
+# Generated analysis and plotting outputs (do not ignore source CSVs)
+generated_results/
+/Results/
+Trial_profiles/
+QC_traces/
+
+# Private study material: keep outside the repository in the first place
+*_private_sources.csv
+PRIVATE_Residual_Source_Manifests.zip
+/Private_Verification/
+anonomyze.csv
+anonymize.csv
+anonymization_mapping.csv
+
+# Local download archives and system clutter
+/*.zip
+Thumbs.db
+Desktop.ini
+.DS_Store
