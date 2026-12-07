@@ -1,0 +1,38 @@
+{
+  "classification": "EXPLORATORY_QC_PENDING_NOT_FINAL_VALIDATED",
+  "statistical_analysis_authorized_as_final": false,
+  "segmentation_sources": [
+    {
+      "experiment": 1,
+      "trials": 1256,
+      "changed_boundaries": 3,
+      "status": "QC_PENDING_NOT_FULLY_VALIDATED",
+      "boundary_data_repository_path": "Data/2_Onset_Offset/Experiments_1_and_2/02_Onset_Offset_ALL_TRIALS.csv",
+      "boundary_match": "All trial keys and both selected boundary values match the supplied reviewed boundary data; original reviewed file SHA256 verified before de-identification.",
+      "previous_package_statistical_input_sha256": "c346d950bae963600c187c4c4ae442ab69ac9a8edbcca084723023d4ec03386e",
+      "statistical_input_sha256": "dde7564a7d3041d938f115fea4852edb161fe261f3e0c79867154b38de93d0e6",
+      "statistical_input_repository_path": "Data/3_Statistical_Analysis_Code/Reviewed_Run/Experiment_1/01_all_trial_metrics_15.csv",
+      "hash_note": "Current hash computed from the supplied 15-outcome CSV during repository review. Previous package hash retained as historical metadata; it does not match the current file."
+    },
+    {
+      "experiment": 2,
+      "trials": 900,
+      "changed_boundaries": 0,
+      "status": "QC_PENDING_NOT_FULLY_VALIDATED",
+      "boundary_data_repository_path": "Data/2_Onset_Offset/Experiment_3/02_Onset_Offset_ALL_TRIALS.csv",
+      "boundary_match": "All trial keys and both selected boundary values match the supplied reviewed boundary data; original reviewed file SHA256 verified before de-identification.",
+      "previous_package_statistical_input_sha256": "597987bdb02b09eded57da7184cc5db60a5195e6abe9d34b46a71e517f614e86",
+      "statistical_input_sha256": "5afd0f0ea3e8de4acd381fda0d4b02e8e1a394fdc23f9c0df6ba77c2c0db1084",
+      "statistical_input_repository_path": "Data/3_Statistical_Analysis_Code/Reviewed_Run/Experiment_2/01_all_trial_metrics_15.csv",
+      "hash_note": "Current hash computed from the supplied 15-outcome CSV during repository review. Previous package hash retained as historical metadata; it does not match the current file."
+    }
+  ],
+  "caveats": [
+    "Only 3 reviewed Experiment 1 trials had their boundaries changed.",
+    "Experiment 2 boundaries unchanged; source provenance pending.",
+    "Other automatic boundaries are not individually validated.",
+    "Do not describe this analysis as finalized manuscript inference."
+  ],
+  "source_run_label": "Run_20261013_181810 (as identified by the supplied unified runner; final manuscript-output version not independently confirmed)",
+  "privacy_transform": "Participant pseudonyms consistent with sections 1 and 2; source file paths removed; ResamplingOrder added to preserve original sorted participant sequence."
+}
