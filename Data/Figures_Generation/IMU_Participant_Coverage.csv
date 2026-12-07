@@ -1,0 +1,100 @@
+Panel,Subject_ID,Subject,Condition,Timing_ms,N_reviewed_trials,N_unique_IMU_trials,N_IMU_records,Missing_trial_IDs,Duplicate_trial_IDs,Status
+A. Experiment 1 — Biceps,subject1,subject1,Biceps 250 ms,250,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject2,subject2,Biceps 250 ms,250,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject3,subject3,Biceps 250 ms,250,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject4,subject4,Biceps 250 ms,250,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject5,subject5,Biceps 250 ms,250,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject6,subject6,Biceps 250 ms,250,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject7,subject7,Biceps 250 ms,250,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject8,subject8,Biceps 250 ms,250,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject9,subject9,Biceps 250 ms,250,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject1,subject1,Biceps 330 ms,330,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject2,subject2,Biceps 330 ms,330,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject3,subject3,Biceps 330 ms,330,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject4,subject4,Biceps 330 ms,330,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject5,subject5,Biceps 330 ms,330,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject6,subject6,Biceps 330 ms,330,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject7,subject7,Biceps 330 ms,330,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject8,subject8,Biceps 330 ms,330,19,19,19,,,COMPLETE
+A. Experiment 1 — Biceps,subject9,subject9,Biceps 330 ms,330,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject1,subject1,Biceps 480 ms,480,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject2,subject2,Biceps 480 ms,480,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject3,subject3,Biceps 480 ms,480,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject4,subject4,Biceps 480 ms,480,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject5,subject5,Biceps 480 ms,480,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject6,subject6,Biceps 480 ms,480,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject7,subject7,Biceps 480 ms,480,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject8,subject8,Biceps 480 ms,480,20,20,20,,,COMPLETE
+A. Experiment 1 — Biceps,subject9,subject9,Biceps 480 ms,480,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject1,subject1,Triceps 100 ms,100,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject2,subject2,Triceps 100 ms,100,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject3,subject3,Triceps 100 ms,100,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject4,subject4,Triceps 100 ms,100,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject5,subject5,Triceps 100 ms,100,19,19,19,,,COMPLETE
+B. Experiment 2 — Triceps,subject10,subject10,Triceps 100 ms,100,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject11,subject11,Triceps 100 ms,100,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject12,subject12,Triceps 100 ms,100,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject13,subject13,Triceps 100 ms,100,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject1,subject1,Triceps 250 ms,250,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject2,subject2,Triceps 250 ms,250,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject3,subject3,Triceps 250 ms,250,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject4,subject4,Triceps 250 ms,250,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject5,subject5,Triceps 250 ms,250,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject10,subject10,Triceps 250 ms,250,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject11,subject11,Triceps 250 ms,250,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject12,subject12,Triceps 250 ms,250,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject13,subject13,Triceps 250 ms,250,19,19,19,,,COMPLETE
+B. Experiment 2 — Triceps,subject1,subject1,Triceps 330 ms,330,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject2,subject2,Triceps 330 ms,330,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject3,subject3,Triceps 330 ms,330,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject4,subject4,Triceps 330 ms,330,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject5,subject5,Triceps 330 ms,330,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject10,subject10,Triceps 330 ms,330,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject11,subject11,Triceps 330 ms,330,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject12,subject12,Triceps 330 ms,330,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject13,subject13,Triceps 330 ms,330,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject1,subject1,Triceps 480 ms,480,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject2,subject2,Triceps 480 ms,480,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject3,subject3,Triceps 480 ms,480,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject4,subject4,Triceps 480 ms,480,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject5,subject5,Triceps 480 ms,480,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject10,subject10,Triceps 480 ms,480,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject11,subject11,Triceps 480 ms,480,20,20,20,,,COMPLETE
+B. Experiment 2 — Triceps,subject12,subject12,Triceps 480 ms,480,19,19,19,,,COMPLETE
+B. Experiment 2 — Triceps,subject13,subject13,Triceps 480 ms,480,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject1,subject1,Biceps 100 ms,100,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject3,subject3,Biceps 100 ms,100,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject5,subject5,Biceps 100 ms,100,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject8,subject8,Biceps 100 ms,100,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject10,subject10,Biceps 100 ms,100,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject14,subject14,Biceps 100 ms,100,20,19,19,7,,MISSING_IMU_TRIALS
+C. Experiment 3 — Biceps and triceps,subject15,subject15,Biceps 100 ms,100,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject16,subject16,Biceps 100 ms,100,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject17,subject17,Biceps 100 ms,100,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject1,subject1,Triceps 100 ms,100,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject3,subject3,Triceps 100 ms,100,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject5,subject5,Triceps 100 ms,100,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject8,subject8,Triceps 100 ms,100,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject10,subject10,Triceps 100 ms,100,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject14,subject14,Triceps 100 ms,100,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject15,subject15,Triceps 100 ms,100,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject16,subject16,Triceps 100 ms,100,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject17,subject17,Triceps 100 ms,100,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject1,subject1,Biceps 330 ms,330,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject3,subject3,Biceps 330 ms,330,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject5,subject5,Biceps 330 ms,330,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject8,subject8,Biceps 330 ms,330,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject10,subject10,Biceps 330 ms,330,20,18,18,9;10,,MISSING_IMU_TRIALS
+C. Experiment 3 — Biceps and triceps,subject14,subject14,Biceps 330 ms,330,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject15,subject15,Biceps 330 ms,330,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject16,subject16,Biceps 330 ms,330,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject17,subject17,Biceps 330 ms,330,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject1,subject1,Triceps 330 ms,330,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject3,subject3,Triceps 330 ms,330,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject5,subject5,Triceps 330 ms,330,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject8,subject8,Triceps 330 ms,330,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject10,subject10,Triceps 330 ms,330,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject14,subject14,Triceps 330 ms,330,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject15,subject15,Triceps 330 ms,330,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject16,subject16,Triceps 330 ms,330,20,20,20,,,COMPLETE
+C. Experiment 3 — Biceps and triceps,subject17,subject17,Triceps 330 ms,330,20,20,20,,,COMPLETE
